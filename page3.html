@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wealth in Hawaii</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f7f7;
+      color: #1a1a1a;
+    }
+
+    .page {
+      display: flex;
+      flex-direction: row;
+      min-height: 100vh;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      box-sizing: border-box;
+    }
+
+    .main {
+      flex: 1;
+      max-width: 900px;
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .sidebar {
+      width: 300px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .ad {
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .ad h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1rem;
+      color: #111827;
+    }
+
+    .ad img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 0.5rem;
+    }
+
+    .site-nav {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+      color: #1a73e8;
+      font-weight: 600;
+    }
+
+    .site-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .main img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 1.5rem;
+    }
+
+    @media (max-width: 980px) {
+      .page {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="main">
+      <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">What is Wealth</a>
+          <a href="page2.html">How to Build Wealth</a>
+          <a href="page3.html">Wealth in Hawaii</a>
+        </nav>
+      </header>
+
+      <h1>Wealth In Hawaii</h1>
+      <p>Kahiau is a Hawaiian word that means to give generously from your heart without expecting anything in return. Many people in Hawaii are friends and family. Kahiau is shown between these people because they are ohana. They do this not just because they're wealthy, but because they look out for one another and show care for their ohana.</p>
+      <p>Giving back to the community and showing wealth to other people can influence many to do the same. It's like a cycle of giving back. When this cycle is created, many people will start to show kahiau and become wealthy. When people do these actions and show kahiau, these people are in need are starting to get back on their feet and start their life back up again. When this happens, this will encourage them to now give back to the community and show kahiau. Since they were once in need, they know what it feels like to struggle in life. This will influence them to donate and show kahiau to more people in the community that are in need. This is the cycle that kahiau and wealth can create.</p>
+      <img src="https://philanthropytogether.org/wp-content/uploads/2021/03/pexels-rodnae-productions-6646923-scaled-2560x1280.jpg" alt="Hawaii community giving back">
+      <p>Giving back to the community should not be because you have to, but because you want to do it. Kahiau means to give generously from your heart without expecting anything in return. This means that you gave back the community without asking for anything in return. You are giving back to the community because in your heart, you know it is the right thing to do.</p>
+    </main>
+
+    <aside class="sidebar" aria-label="Sponsored ads">
+      <section class="ad" aria-label="Advertisement">
+        <h2>Sponsored: Island Essentials</h2>
+        <p>Stock up on eco-friendly gear and essentials for your next Hawaiian adventure.</p>
+        <img src="https://via.placeholder.com/300x150?text=Ad+7" alt="Island Essentials">
+      </section>
+
+      <section class="ad" aria-label="Advertisement">
+        <h2>Sponsored: Ocean Tours</h2>
+        <p>Book a guided ocean tour that supports reef restoration and local conservation.</p>
+        <img src="https://via.placeholder.com/300x150?text=Ad+8" alt="Ocean Tours">
+      </section>
+
+      <section class="ad" aria-label="Advertisement">
+        <h2>Sponsored: Local Eats</h2>
+        <p>Find the best spots to try traditional Hawaiian cuisine from people who know it best.</p>
+        <img src="https://via.placeholder.com/300x150?text=Ad+9" alt="Local Eats">
+      </section>
+    </aside>
+  </div>
+</body>
+</html>
